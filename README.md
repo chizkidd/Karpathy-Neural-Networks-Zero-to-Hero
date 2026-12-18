@@ -3,7 +3,17 @@
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=chizkidd.Karpathy-Neural-Networks-Zero-to-Hero)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/chizkidd/Karpathy-Neural-Networks-Zero-to-Hero)
 
-> **Note:** Specialized deep-dive into neural networks here. For RNNs/CNNs/sequence models, see [deep-learning-models](https://github.com/chizkidd/deep-learning-models). For attention-based models (eg. transformers, GPT), see [transformers-from-scratch](https://github.com/chizkidd/transformers-from-scratch).
+> **Note:** Specialized deep-dive into neural networks here. For other topics, see the list below:
+> - RNNs/CNNs/sequence models: [deep-learning-models](https://github.com/chizkidd/deep-learning-models)
+> - Attention-based models (eg. transformers, GPT): [transformers-from-scratch](https://github.com/chizkidd/transformers-from-scratch)
+> - Micheal Nielsen Neural Networks & Deep Learning: [Course](https://github.com/chizkidd/mnielsen-neural-networks-and-deep-learning)
+> - Fast.ai Practical Deep Learning for Coders: [Course](https://github.com/chizkidd/fastai)
+> - Computer Vision: [EECS498-Deep-Learning-for-Computer-Vision](https://github.com/chizkidd/EECS498-Deep-Learning-for-Computer-Vision)
+> - Reinforcement Learning (Sutton & Barto) Notes: [Github](https://github.com/chizkidd/rl-sutton-barto-notes), [PDF](https://chizkidd.github.io/rl-sutton-barto-notes/rl-notes.pdf), [HTML](https://chizkidd.github.io/rl-sutton-barto-notes/)
+> - Deep Reinforcement Learning: [Huggingface-deep-RL-course](https://github.com/chizkidd/huggingface-deep-RL-course)
+> - Inference Engineering: [mini-vllm](https://github.com/chizkidd/mini-vllm)
+
+
 
 # Neural Networks: Zero to Hero
 
