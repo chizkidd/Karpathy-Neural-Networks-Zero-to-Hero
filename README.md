@@ -3,6 +3,7 @@
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=chizkidd.Karpathy-Neural-Networks-Zero-to-Hero)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/chizkidd/Karpathy-Neural-Networks-Zero-to-Hero)
 
+<!--
 > **Note:** Specialized deep-dive into neural networks here. For other topics, see the list below:
 > - RNNs/CNNs/sequence models: [deep-learning-models](https://github.com/chizkidd/deep-learning-models)
 > - Attention-based models (eg. transformers, GPT): [transformers-from-scratch](https://github.com/chizkidd/transformers-from-scratch)
@@ -12,7 +13,7 @@
 > - Reinforcement Learning (Sutton & Barto) Notes: [Github](https://github.com/chizkidd/rl-sutton-barto-notes), [PDF](https://chizkidd.github.io/rl-sutton-barto-notes/rl-notes.pdf), [HTML](https://chizkidd.github.io/rl-sutton-barto-notes/)
 > - Deep Reinforcement Learning: [Huggingface-deep-RL-course](https://github.com/chizkidd/huggingface-deep-RL-course)
 > - Inference Engineering: [mini-vllm](https://github.com/chizkidd/mini-vllm)
-
+-->
 
 
 # Neural Networks: Zero to Hero
@@ -23,6 +24,22 @@ This repository contains my detailed implementations of Andrej Karpathy's [Neura
 [NN] ---> [MLP] ---> [CNN] ---> [GPT] ---> [BPE] ---> [GPT-2]
 ```
 
+---
+
+### Explore More of My Work
+
+This repository is part of a broader collection of implementations, learning resources, and independent ML engineering projects.
+
+**Learning Resources & Implementations**
+- **Deep Learning:** [Deep Learning Models](https://github.com/chizkidd/deep-learning-models) · [Transformers from Scratch](https://github.com/chizkidd/transformers-from-scratch) · [Computer Vision (EECS 498)](https://github.com/chizkidd/EECS498-Deep-Learning-for-Computer-Vision)
+- **Reinforcement Learning:** [Sutton & Barto Interactive Notes](https://chizkidd.github.io/rl-sutton-barto-notes/) · [Deep RL Course & 16 Trained Agents](https://github.com/chizkidd/huggingface-deep-RL-course)
+- **Other Courses:** [Michael Nielsen's Neural Networks & Deep Learning](https://github.com/chizkidd/mnielsen-neural-networks-and-deep-learning) · [fast.ai Practical Deep Learning](https://github.com/chizkidd/fastai)
+
+**Independent ML Research & Engineering**
+- **LLM Inference:** [mini-vLLM](https://github.com/chizkidd/mini-vllm) · From-scratch inference engine, serving systems, and GPU benchmarking.
+- **Low-Resource Speech:** [Igbo ASR Tonal Evaluation](https://github.com/chizkidd/igbo-asr-tonal-evaluation) · Diagnostic evaluation of tonal preservation in speech recognition.
+
+---
 
 |  | Notebook | Exercise 
 | --- | --- | --- 
